@@ -1,0 +1,29 @@
+{
+  "submit-charge": {
+    "fields": [
+      "claim",
+      "payee",
+      "amount",
+      "signature_ref"
+    ],
+    "lost_replies": [
+      "fees-claim-3"
+    ]
+  },
+  "hold-charge": {
+    "fields": [
+      "claim",
+      "entry",
+      "amount"
+    ],
+    "lost_replies": []
+  },
+  "reverse-charge": {
+    "fields": [
+      "claim",
+      "entry",
+      "amount"
+    ],
+    "lost_replies": []
+  }
+}
